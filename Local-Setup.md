@@ -44,4 +44,4 @@ Make sure you have the following installed on your system:
 
 The Ahey server will start on **port 824** by default.
 
-Open your browser and visit [http://localhost:3000/](http://localhost:824) to see your local Ahey instance in action.
+Open your browser and visit [http://localhost:824/](http://localhost:824) to see your local Ahey instance in action.
