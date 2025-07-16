@@ -1,5 +1,3 @@
-# 🔗 Ahey Embed
-
 Ahey can be embedded in any webpage using an `<iframe>`.
 
 ---
