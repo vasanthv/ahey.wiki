@@ -28,6 +28,3 @@ Replace `your-channel-here` with the channel name you want to embed:
 | `name`    | Adds a default name for the user.                                 | string  | `John`  | `null`  |
 | `chat`    | Boolean to disable the chat feature. Set `false` to disable chat. | boolean | `false` | `true`  |
 
----
-
-Let me know if you want me to add a note about privacy, responsive styling tips, or usage recommendations!
