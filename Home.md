@@ -12,7 +12,7 @@ Answers to the most common questions about how Ahey works, what it's for, and ho
 
 ### 🔗 [[How to Embed an Ahey Channel](https://github.com/vasanthv/hello/wiki/Embed-Ahey)]
 
-Learn how to embed a specific Ahey channel into your website or app. Perfect for newsletters, community pages, or status boards.
+Learn how to embed a specific Ahey channel into your website or app. 
 
 ### 💻 [[Running Ahey Locally](https://github.com/vasanthv/hello/wiki/Local-setup)]
 
