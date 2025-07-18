@@ -22,7 +22,7 @@ For developers interested in self-hosting or contributing to Ahey. This guide wa
 
 ## 💬 Join the Discussion
 
-Have questions, ideas, or feedback? Head over to [[GitHub Discussions](https://github.com/vasanthv/ahey/discussions)] to start a conversation with the Ahey community.
+Have questions, ideas, or feedback? Head over to [GitHub Discussions](https://github.com/vasanthv/ahey/discussions) to start a conversation with the Ahey community.
 
 We welcome:
 
