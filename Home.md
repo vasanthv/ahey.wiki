@@ -6,15 +6,15 @@
 
 ## 📚 Available Documentation
 
-### ✅ [[FAQ](https://github.com/vasanthv/hello/wiki/FAQ)]
+### ✅ [FAQ](https://github.com/vasanthv/hello/wiki/FAQ)
 
 Answers to the most common questions about how Ahey works, what it's for, and how to use it effectively.
 
-### 🔗 [[How to Embed an Ahey Channel](https://github.com/vasanthv/hello/wiki/Embed-Ahey)]
+### 🔗 [How to Embed an Ahey Channel](https://github.com/vasanthv/hello/wiki/Embed-Ahey)
 
 Learn how to embed a specific Ahey channel into your website or app. 
 
-### 💻 [[Running Ahey Locally](https://github.com/vasanthv/hello/wiki/Local-setup)]
+### 💻 [Running Ahey Locally](https://github.com/vasanthv/hello/wiki/Local-setup)
 
 For developers interested in self-hosting or contributing to Ahey. This guide walks you through setting up Ahey on your local machine.
 
