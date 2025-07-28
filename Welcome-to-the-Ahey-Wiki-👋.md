@@ -1,5 +1,3 @@
-# Welcome to the Ahey Wiki 👋
-
 **Ahey** is a simple, ephemeral broadcast system over web push and WebRTC — no installs, no accounts required. This wiki serves as the official documentation hub for Ahey.
 
 ---
